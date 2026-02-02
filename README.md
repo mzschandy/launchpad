@@ -15,7 +15,7 @@
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/mzswchandy/launchpad.git
+git clone https://github.com/mzschandy/launchpad.git
 cd launchpad
 ```
 
